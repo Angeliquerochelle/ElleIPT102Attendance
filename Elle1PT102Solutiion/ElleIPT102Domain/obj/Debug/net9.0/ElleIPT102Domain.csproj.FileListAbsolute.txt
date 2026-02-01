@@ -1,0 +1,11 @@
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\Elle1PT102Solutiion\ElleIPT102Domain\bin\Debug\net9.0\ElleIPT102Domain.deps.json
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\Elle1PT102Solutiion\ElleIPT102Domain\bin\Debug\net9.0\ElleIPT102Domain.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\Elle1PT102Solutiion\ElleIPT102Domain\bin\Debug\net9.0\ElleIPT102Domain.pdb
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\Elle1PT102Solutiion\ElleIPT102Domain\obj\Debug\net9.0\ElleIPT102Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\Elle1PT102Solutiion\ElleIPT102Domain\obj\Debug\net9.0\ElleIPT102Domain.AssemblyInfoInputs.cache
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\Elle1PT102Solutiion\ElleIPT102Domain\obj\Debug\net9.0\ElleIPT102Domain.AssemblyInfo.cs
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\Elle1PT102Solutiion\ElleIPT102Domain\obj\Debug\net9.0\ElleIPT102Domain.csproj.CoreCompileInputs.cache
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\Elle1PT102Solutiion\ElleIPT102Domain\obj\Debug\net9.0\ElleIPT102Domain.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\Elle1PT102Solutiion\ElleIPT102Domain\obj\Debug\net9.0\refint\ElleIPT102Domain.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\Elle1PT102Solutiion\ElleIPT102Domain\obj\Debug\net9.0\ElleIPT102Domain.pdb
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\Elle1PT102Solutiion\ElleIPT102Domain\obj\Debug\net9.0\ref\ElleIPT102Domain.dll

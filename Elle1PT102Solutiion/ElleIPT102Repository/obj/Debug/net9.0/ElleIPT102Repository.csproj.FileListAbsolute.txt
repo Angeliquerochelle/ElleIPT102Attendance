@@ -1,0 +1,12 @@
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\Elle1PT102Solutiion\ElleIPT102Repository\bin\Debug\net9.0\ElleIPT102Repository.deps.json
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\Elle1PT102Solutiion\ElleIPT102Repository\bin\Debug\net9.0\ElleIPT102Repository.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\Elle1PT102Solutiion\ElleIPT102Repository\bin\Debug\net9.0\ElleIPT102Repository.pdb
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\Elle1PT102Solutiion\ElleIPT102Repository\obj\Debug\net9.0\ElleIPT102Repository.csproj.AssemblyReference.cache
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\Elle1PT102Solutiion\ElleIPT102Repository\obj\Debug\net9.0\ElleIPT102Repository.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\Elle1PT102Solutiion\ElleIPT102Repository\obj\Debug\net9.0\ElleIPT102Repository.AssemblyInfoInputs.cache
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\Elle1PT102Solutiion\ElleIPT102Repository\obj\Debug\net9.0\ElleIPT102Repository.AssemblyInfo.cs
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\Elle1PT102Solutiion\ElleIPT102Repository\obj\Debug\net9.0\ElleIPT102Repository.csproj.CoreCompileInputs.cache
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\Elle1PT102Solutiion\ElleIPT102Repository\obj\Debug\net9.0\ElleIPT102Repository.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\Elle1PT102Solutiion\ElleIPT102Repository\obj\Debug\net9.0\refint\ElleIPT102Repository.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\Elle1PT102Solutiion\ElleIPT102Repository\obj\Debug\net9.0\ElleIPT102Repository.pdb
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\Elle1PT102Solutiion\ElleIPT102Repository\obj\Debug\net9.0\ref\ElleIPT102Repository.dll

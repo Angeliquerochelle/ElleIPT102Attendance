@@ -1,0 +1,17 @@
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\Elle1PT102Solutiion\Elle102Framework\bin\Debug\net9.0\Elle102Framework.deps.json
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\Elle1PT102Solutiion\Elle102Framework\bin\Debug\net9.0\Elle102Framework.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\Elle1PT102Solutiion\Elle102Framework\bin\Debug\net9.0\Elle102Framework.pdb
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\Elle1PT102Solutiion\Elle102Framework\bin\Debug\net9.0\ElleIPT102Domain.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\Elle1PT102Solutiion\Elle102Framework\bin\Debug\net9.0\ElleIPT102Repository.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\Elle1PT102Solutiion\Elle102Framework\bin\Debug\net9.0\ElleIPT102Domain.pdb
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\Elle1PT102Solutiion\Elle102Framework\bin\Debug\net9.0\ElleIPT102Repository.pdb
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\Elle1PT102Solutiion\Elle102Framework\obj\Debug\net9.0\Elle102Framework.csproj.AssemblyReference.cache
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\Elle1PT102Solutiion\Elle102Framework\obj\Debug\net9.0\Elle102Framework.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\Elle1PT102Solutiion\Elle102Framework\obj\Debug\net9.0\Elle102Framework.AssemblyInfoInputs.cache
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\Elle1PT102Solutiion\Elle102Framework\obj\Debug\net9.0\Elle102Framework.AssemblyInfo.cs
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\Elle1PT102Solutiion\Elle102Framework\obj\Debug\net9.0\Elle102Framework.csproj.CoreCompileInputs.cache
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\Elle1PT102Solutiion\Elle102Framework\obj\Debug\net9.0\Elle102F.04EC234C.Up2Date
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\Elle1PT102Solutiion\Elle102Framework\obj\Debug\net9.0\Elle102Framework.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\Elle1PT102Solutiion\Elle102Framework\obj\Debug\net9.0\refint\Elle102Framework.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\Elle1PT102Solutiion\Elle102Framework\obj\Debug\net9.0\Elle102Framework.pdb
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\Elle1PT102Solutiion\Elle102Framework\obj\Debug\net9.0\ref\Elle102Framework.dll

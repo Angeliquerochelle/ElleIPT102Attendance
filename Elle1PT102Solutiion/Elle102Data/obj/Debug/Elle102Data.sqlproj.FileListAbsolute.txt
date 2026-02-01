@@ -1,0 +1,6 @@
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\Elle1PT102Solutiion\Elle102Data\bin\Debug\Elle102Data.dacpac
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\Elle1PT102Solutiion\Elle102Data\bin\Debug\Elle102Data.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\Elle1PT102Solutiion\Elle102Data\bin\Debug\Elle102Data.pdb
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\Elle1PT102Solutiion\Elle102Data\obj\Debug\Elle102Data.sqlproj.AssemblyReference.cache
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\Elle1PT102Solutiion\Elle102Data\obj\Debug\Elle102Data.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\Elle1PT102Solutiion\Elle102Data\obj\Debug\Elle102Data.pdb
